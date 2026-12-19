@@ -1,0 +1,6 @@
+{
+  "name": "Sri Anjanadri Enterprises",
+  "description": "Wholesale cool drinks inventory, dispatch tracking, expiry alerts, and mobile billing book for Sri Anjanadri Enterprises.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

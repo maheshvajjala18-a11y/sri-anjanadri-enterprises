@@ -1,0 +1,12 @@
+{
+  "appId": "com.srianjanadri.enterprises",
+  "appName": "Sri Anjanadri Enterprises",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#F4F6FA",
+    "allowMixedContent": false
+  }
+}
